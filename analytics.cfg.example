@@ -1,0 +1,7 @@
+; Copy to analytics.cfg (gitignored) and fill the two Google values.
+
+[remote]
+provider="ga4"
+endpoint="https://www.google-analytics.com/mp/collect"
+measurement_id="G-XXXXXXXX"
+api_key="YOUR_MEASUREMENT_PROTOCOL_API_SECRET"

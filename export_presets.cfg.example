@@ -1,0 +1,23 @@
+; Copy to export_presets.cfg and fill keystore paths/passwords locally.
+; That file is gitignored.
+
+[preset.0]
+name="Play"
+platform="Android"
+runnable=true
+export_path="build/Pipes.aab"
+
+[preset.0.options]
+gradle_build/use_gradle_build=true
+gradle_build/export_format=1
+gradle_build/min_sdk="24"
+architectures/arm64-v8a=true
+version/code=2
+version/name="0.1.1"
+package/unique_name="com.montesec.pipes"
+package/name="Pipes"
+permissions/vibrate=true
+permissions/internet=true
+keystore/release="~/.android/pipes-upload.keystore"
+keystore/release_user="pipes"
+keystore/release_password=""

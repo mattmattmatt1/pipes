@@ -1,0 +1,45 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Pipes"
+config/description="Connect the pipes. Let it flow."
+config/version="0.1.1"
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://assets/images/icon.png"
+
+[autoload]
+
+Save="*res://autoload/Save.gd"
+Sfx="*res://autoload/Sfx.gd"
+Haptics="*res://autoload/Haptics.gd"
+Game="*res://autoload/Game.gd"
+Analytics="*res://autoload/Analytics.gd"
+MCPRuntime="*res://addons/godot_mcp/runtime/mcp_runtime.gd"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg")
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.043, 0.071, 0.125, 1)
