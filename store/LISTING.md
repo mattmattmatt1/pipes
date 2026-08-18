@@ -69,7 +69,9 @@ When ads or IAP land you need a privacy policy URL and an updated Data safety fo
 
 ## Version
 
-- versionName: 0.1.0  
-- versionCode: 1  
+- versionName: 0.1.1  
+- versionCode: 2  
 - minSdk: 24  
 - abi: arm64-v8a  
+
+Privacy policy URL: https://mattmattmatt1.github.io/pipes/
